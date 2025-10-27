@@ -1,0 +1,6 @@
+@MyShellApp.Server_HostAddress = http://localhost:5140
+
+GET {{MyShellApp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

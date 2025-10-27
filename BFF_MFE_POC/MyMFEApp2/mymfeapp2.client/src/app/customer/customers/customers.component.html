@@ -1,0 +1,28 @@
+<h1 id="tableLabel">Customers</h1>
+
+<table *ngIf="customers" class='table table-striped' aria-labelledby="tableLabel">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th>City</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Subscription Start Date</th>
+            <th>Subscription End Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let customer of customers">
+            <td>{{ customer.id }}</td>
+            <td>{{ customer.name }}</td>
+            <td>{{ customer.address }}</td>
+            <td>{{ customer.city }}</td>
+            <td>{{ customer.email }}</td>
+            <td>{{ customer.phone }}</td>
+            <td>{{ customer.subscriptionStartDate | date }}</td>
+            <td>{{ customer.subscriptionEndDate | date }}</td>
+        </tr>
+    </tbody>
+</table>

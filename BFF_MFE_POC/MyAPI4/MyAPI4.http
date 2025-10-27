@@ -1,0 +1,6 @@
+@MyAPI4_HostAddress = http://localhost:5115
+
+GET {{MyAPI4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

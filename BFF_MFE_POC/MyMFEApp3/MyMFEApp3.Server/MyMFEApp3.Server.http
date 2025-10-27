@@ -1,0 +1,6 @@
+@MyMFEApp3.Server_HostAddress = http://localhost:5122
+
+GET {{MyMFEApp3.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
